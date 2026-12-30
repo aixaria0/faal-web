@@ -1,38 +1,15 @@
-# Faal Web
+# Faal Web | فال شاهنامه
 
-A standalone browser prototype for interactive reflection, as identified by the public repository description.
+A Persian-language, single-page reflection interface inspired by Ferdowsi and the Shahnameh. It presents a conversational court-themed experience with text input, a Shahnameh reflection action, and controls for voice interaction.
 
-## Status and scope
+## Interface
 
-At the reviewed source revision the implementation surface consists of one HTML document. This is a prototype, not a validated or maintained application release.
+The entire prototype is contained in [index.html](index.html). Its interface includes Persian message rendering, a **فال شاهنامه** action, and microphone and audio-playback controls.
 
-Reviewed source baseline: [`e4ff687201e1`](https://github.com/aixaria0/faal-web/tree/e4ff687201e1197890b8819f51ec1e0b6629b9bd). This records the source state before this documentation change.
+## Preview
 
-## Repository structure
+Serve the page from a local static HTTP server and open it in a browser. External model and voice capabilities depend on their integrations and permissions; use a clean browser profile for testing.
 
-| Path | Role |
-| --- | --- |
-| `index.html` | Standalone browser document |
+The reviewed source baseline had a successful GitHub check rollup. A browser smoke test for Persian text, voice interaction and external service behavior remains the next validation step.
 
-## Build and verification
-
-No root package-script configuration was present at the reviewed source baseline.
-
-## Verification and limitations
-
-- The reviewed default-branch commit had a successful GitHub check rollup; check scope and current reproducibility were not independently revalidated.
-- No build, test, application execution, or deployment was performed for this documentation overview.
-- No product, production, or security readiness claim is made by this overview.
-
-## License
-
-No license file was identified in the reviewed repository root. Consult the repository's applicable licensing terms before reuse or redistribution.
-
-## Original repository note
-
-Preserved from the previous README:
-
-```text
-# Faal
-Faal
-```
+Consult applicable licensing terms before redistributing the prototype.
